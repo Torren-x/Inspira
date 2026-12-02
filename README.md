@@ -18,8 +18,8 @@
 ## 安装与运行
 
 ```bash
-git clone https://github.com/<你的用户名>/<仓库名>.git
-cd <仓库名>
+git clone https://github.com/Torren-x/Inspira.git
+cd Inspira
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
